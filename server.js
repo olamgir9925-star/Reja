@@ -16,14 +16,17 @@ app.set("view engine", "ejs");
 
 // 4 Routing code
 app.post("/create-item",  (req, res) => {
-    // TODO: code with db here
+    console.log(req.body);
+    res.json({test: "success"})
 });  
 app.get("/", function (req, res) {
     res.render("harid");
 });  
+// xato git 
 
 const server = http.createServer(app);
 let PORT = 3000;
 server.listen(PORT, function () {
     console.log(`The server is running successfully on port ${PORT}`);
 });
+
