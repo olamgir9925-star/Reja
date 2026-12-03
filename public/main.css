@@ -1,0 +1,752 @@
+body {
+  background-color: var(--Background, #f0f0f6);
+  padding-bottom: 400px;
+}
+
+.BdyDiv {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.ParentDiv {
+  width: 1440px;
+  height: 1515px;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 2px;
+  background-color: var(--Background, #f0f0f6);
+}
+
+.Left_main {
+  height: 1515px;
+  width: 305px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+}
+
+.Left_main_1 {
+  position: relative;
+  width: 219px;
+  height: 281px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: 40px;
+  margin-right: 46px;
+  margin-top: 50px;
+  margin-bottom: 0;
+}
+
+.Left_main_1_img_div {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 0;
+}
+
+.ProfilePic {
+  width: 150px;
+  height: 150px;
+  border-radius: 150px;
+}
+
+.Left_main_1_name_h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  margin-top: 31px;
+  margin-bottom: 0;
+}
+
+.Left_main_1_kasb_p {
+  font-size: 15px;
+  color: var(--Paragraph-Font, #767676);
+  margin-top: 15px;
+}
+
+.Left_main_1_icons_div {
+  display: flex;
+  flex-direction: row;
+  height: 24px;
+  width: 219px;
+  justify-content: space-between;
+}
+
+.facebdiv {
+  width: 24px;
+  height: 24px;
+  background-color: yellow;
+  border-radius: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.faceIcon {
+  font-size: 14px;
+}
+
+.Left_main_line1 {
+  width: 220px;
+  height: 1.5px;
+  background: #f0f0f6;
+  margin-top: 25px;
+  margin-bottom: 0;
+}
+
+.Left_main_2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 220px;
+  height: 126px;
+  margin-top: 25px;
+  margin-bottom: 0;
+}
+
+.PersonInfos {
+  display: flex;
+  flex-direction: column;
+  row-gap: 7px;
+}
+
+.AgeKey {
+  width: 46px;
+  height: 24px;
+  background: var(--Yellow, #ffb400);
+}
+
+.ResidenceKey {
+  width: 78px;
+  height: 24px;
+  background: var(--Yellow, #ffb400);
+}
+
+.FreelanceKey {
+  width: 74px;
+  height: 24px;
+  background: var(--Yellow, #ffb400);
+}
+
+.AddressKey {
+  width: 63px;
+  height: 24px;
+  background: var(--Yellow, #ffb400);
+}
+
+.PersonAns {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+
+.AgeVal {
+  font-size: 15px;
+  color: var(--Black, #2b2b2b);
+}
+
+.ResidenceVal {
+  font-size: 15px;
+  color: var(--Black, #2b2b2b);
+}
+
+.FreelanceVal {
+  font-size: 15px;
+  color: var(--Available, #7eb942);
+}
+
+.AddressVal {
+  font-size: 15px;
+  color: var(--Black, #2b2b2b);
+}
+
+.Left_main_3 {
+  display: flex;
+  flex-direction: column;
+  width: 220px;
+  height: 153px;
+  margin-top: 25px;
+  margin-bottom: 0;
+}
+
+.Langh1 {
+  font-size: 18px;
+  color: var(--Black, #2b2b2b);
+  margin-bottom: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.UzbekDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 15px;
+  margin-bottom: 0;
+}
+
+.Left_main3yellow1 {
+  width: 220px;
+  height: 4px;
+  border-color: #ffb400;
+  background-color: #ffb400;
+  border-style: solid;
+  margin-bottom: 0;
+}
+
+.EnglishDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 0;
+}
+
+.Left_main3yellow2 {
+  width: 220px;
+  height: 4px;
+  border-color: #ffb400;
+  border-style: solid;
+  margin-bottom: 0;
+}
+
+.ChiziqProcent1 {
+  width: 195px;
+  height: 2px;
+  background-color: #ffb400;
+}
+
+.KoreanDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 0;
+}
+
+.Left_main3yellow3 {
+  width: 220px;
+  height: 4px;
+  border-color: #ffb400;
+  border-style: solid;
+  margin-bottom: 0;
+}
+
+.ChiziqProcent2 {
+  width: 135px;
+  height: 2px;
+  background-color: #ffb400;
+}
+
+.Left_main_line3 {
+  width: 220px;
+  height: 1.5px;
+  background: #f0f0f6;
+  margin-top: 90px;
+  margin-bottom: 0;
+}
+
+.Left_main_4 {
+  display: flex;
+  flex-direction: column;
+  width: 220px;
+  height: 242px;
+  margin-top: 25px;
+  margin-bottom: 0;
+}
+
+.SkillsH1 {
+  font-size: 18px;
+  color: var(--Black, #2b2b2b);
+  margin-bottom: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.HtmlDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 0;
+}
+
+.Left_main4SkillPer1 {
+  width: 220px;
+  height: 4px;
+  border-color: #ffb400;
+  border-style: solid;
+  margin-bottom: 0;
+}
+
+.ChiziqProcentSkl1 {
+  width: 205px;
+  height: 2px;
+  background-color: #ffb400;
+}
+
+.CssDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 0;
+}
+
+.Left_main4SkillPer2 {
+  width: 220px;
+  height: 4px;
+  border-color: #ffb400;
+  border-style: solid;
+  margin-bottom: 0;
+}
+
+.ChiziqProcentSkl2 {
+  width: 195px;
+  height: 2px;
+  background-color: #ffb400;
+}
+
+.JSDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 0;
+}
+
+.Left_main4SkillPer3 {
+  width: 220px;
+  height: 4px;
+  border-color: #ffb400;
+  border-style: solid;
+  margin-bottom: 0;
+}
+
+.ChiziqProcentSkl3 {
+  width: 135px;
+  height: 2px;
+  background-color: #ffb400;
+}
+
+.NodeJSDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 0;
+}
+
+.Left_main4SkillPer4 {
+  width: 220px;
+  height: 4px;
+  border-color: #ffb400;
+  border-style: solid;
+  margin-bottom: 0;
+}
+
+.ChiziqProcentSkl4 {
+  width: 135px;
+  height: 2px;
+  background-color: #ffb400;
+}
+
+.Left_main_line4 {
+  margin-top: 45px;
+  width: 220px;
+  height: 1.5px;
+  background: #f0f0f6;
+  margin-bottom: 0;
+}
+
+.Left_main_5 {
+  margin-top: 25px;
+  width: 186px;
+  height: 148px;
+}
+
+.ExtraH1 {
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--Black, #2b2b2b);
+  margin-bottom: 0;
+}
+
+.ExtraBgDiv {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.MathDiv {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 0;
+}
+
+.PasteIcon {
+  width: 15px;
+  height: 15px;
+}
+
+.MathP {
+  font-size: 15px;
+  color: var(--Paragraph-Font, #767676);
+}
+
+.GitDiv {
+  margin-top: 5px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 0;
+}
+
+.PasteIcon2 {
+  width: 15px;
+  height: 15px;
+}
+
+.GithubP {
+  font-size: 15px;
+  color: var(--Paragraph-Font, #767676);
+}
+
+.PandaDiv {
+  margin-top: 5px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 0;
+}
+
+.PasteIcon3 {
+  width: 15px;
+  height: 15px;
+}
+
+.PandaP {
+  font-size: 15px;
+  color: var(--Paragraph-Font, #767676);
+}
+
+.VisionDiv {
+  margin-top: 5px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 0;
+}
+
+.PasteIcon4 {
+  width: 15px;
+  height: 15px;
+}
+
+.VisionP {
+  font-size: 15px;
+  color: var(--Paragraph-Font, #767676);
+}
+
+.Left_main_line5 {
+  margin-top: 25px;
+  width: 220px;
+  height: 1.5px;
+  background: #f0f0f6;
+  margin-bottom: 0;
+}
+
+.BtnCVDiv {
+  width: 220px;
+  height: 40px;
+  margin-top: 25px;
+}
+
+.BtnCV {
+  width: 220px;
+  height: 40px;
+  background-color: #ffb400;
+  color: var(--Black, #2b2b2b);
+  font-family: Arial, Helvetica, sans-serif;
+  border: none;
+  font-weight: bold;
+}
+
+.DownloadIcon {
+  width: 11.667px;
+  height: 12px;
+}
+
+.Middle_main {
+  width: 1027px;
+  height: 1515px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--Background, #f0f0f6);
+}
+
+.MainMenu {
+  width: 970px;
+  height: 467px;
+  background-color: white;
+  margin-left: 30px;
+  margin-right: 27px;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 0;
+}
+
+.MenuTextSide {
+  display: flex;
+  flex-direction: column;
+  margin-left: 60px;
+  margin-top: 93px;
+}
+
+.TextIntro {
+  font-size: 48px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--Black, #2b2b2b);
+  width: 500px;
+  height: 118px;
+  margin-bottom: 0;
+}
+
+.UzunIntroGap {
+  width: 484px;
+  height: 88px;
+  margin-top: 18px;
+  font-size: 16px;
+  color: #767676;
+  margin-bottom: 0;
+}
+
+.IntroBtnDiv {
+  width: 154px;
+  height: 51px;
+  margin-top: 25px;
+}
+
+.IntroBtn {
+  width: 154px;
+  height: 51px;
+  background-color: #ffb400;
+  border: none;
+  color: var(--Black, #2b2b2b);
+  font-weight: bold;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.BtnIntroIcn {
+  width: 16px;
+  height: 16px;
+}
+
+.MenuImgSide {
+  width: 325.719px;
+  height: 459.09px;
+  margin-right: 57.6px;
+}
+
+.TimurImg {
+  width: 325.719px;
+  height: 459.09px;
+}
+
+.PolygonDiv {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  right: 20px;
+  bottom: 25px;
+}
+
+.PolygonIcn {
+  width: 16px;
+  height: 16px;
+}
+
+.Ellipse13Div {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  right: 420px;
+  bottom: 85px;
+}
+
+.Ellipse13Icn {
+  width: 16px;
+  height: 16px;
+}
+
+.Rectangle52 {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  transform: rotate(26.052deg);
+  border: 2px solid rgba(0, 71, 255, 0.8);
+  bottom: 150px;
+  left: 360px;
+}
+
+.Ellipse16Div {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  left: 80px;
+  bottom: 25px;
+}
+
+.Ellipse16Icn {
+  width: 16px;
+  height: 16px;
+}
+
+.Ellipse15Div {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  left: 40px;
+  top: 25px;
+}
+
+.Ellipse15Icn {
+  width: 16px;
+  height: 16px;
+}
+
+.Ellipse12Div {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  right: 470px;
+  top: 25px;
+}
+
+.Ellipse12Icn {
+  width: 16px;
+  height: 16px;
+}
+
+.Rectangle51 {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  transform: rotate(26.052deg);
+  border: 2px solid rgba(255, 180, 0, 0.8);
+  top: 50px;
+  right: 40px;
+}
+
+.MainMyServices {
+  margin-top: 138px;
+  width: 970px;
+  height: 653px;
+  margin-left: 30px;
+  margin-right: 27px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--Background, #f0f0f6);
+}
+
+.TextSrvsDiv {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.MySrs {
+  font-size: 32px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 0;
+  margin-top: 10px;
+}
+
+.MySrsSntns {
+  font-size: 15px;
+  width: 400px;
+  margin-top: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #767676;
+}
+
+.ServiceGridsDiv {
+  display: grid;
+  grid-template-columns: 310px 310px 310px;
+  column-gap: 20px;
+  row-gap: 20px;
+  margin-top: 50px;
+}
+
+.Grid1 {
+  height: 225px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.WebSentence {
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #2b2b2b;
+}
+
+.WebSentence2 {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #767676;
+}
+
+.Right_main {
+  width: 108px;
+  height: 1515px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+}
+
+.MainOyDiv {
+  width: 30px;
+  height: 30px;
+  margin-bottom: 0;
+  margin-top: 40px;
+}
+
+.OyIcon {
+  width: 30px;
+  height: 30px;
+}
+
+.Main2Qolgan {
+  margin-top: 215px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 43px;
+}
+
+.HomeDiv {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  border: none;
+  background-color: var(--Background, #f0f0f6);
+}
+
+.HomeIcon {
+  width: 18px;
+  height: 18px;
+}

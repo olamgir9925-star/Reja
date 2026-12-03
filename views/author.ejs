@@ -1,1 +1,393 @@
-<div>Hello world</div>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="/main.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+      rel="stylesheet"
+    />
+    <script src="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+
+    <title>My Portfolio</title>
+  </head>
+
+  <body>
+    <div class="BdyDiv">
+      <div class="ParentDiv">
+        <div class="Left_main">
+          <div class="Left_main_1">
+            <div class="Left_main_1_img_div">
+              <img
+                class="ProfilePic"
+                src=" /Author/images/profile.png"
+                alt=""
+              />
+            </div>
+            <h1 class="Left_main_1_name_h1"><%=user.name%></h1>
+            <p class="Left_main_1_kasb_p"><%=user.profession%></p>
+
+            <div class="Left_main_1_icons_div">
+              <div class="facebdiv">
+                <img
+                  class="faceIcon"
+                  src=" /Author/Icons/Icons-facebook.svg "
+                  alt=""
+                />
+              </div>
+              <div class="facebdiv">
+                <img
+                  class="faceIcon"
+                  src=" /Author/Icons/Icons-instagram.svg "
+                  alt=""
+                />
+              </div>
+              <div class="facebdiv">
+                <img
+                  class="faceIcon"
+                  src=" /Author/Icons/Icons-twitter.svg "
+                  alt=""
+                />
+              </div>
+              <div class="facebdiv">
+                <img
+                  class="faceIcon"
+                  src=" /Author/Icons/Icons-linkedin.svg "
+                  alt=""
+                />
+              </div>
+              <div class="facebdiv">
+                <img
+                  class="faceIcon"
+                  src=" /Author/Icons/Icons-Youtube.svg "
+                  alt=""
+                />
+              </div>
+              <div class="facebdiv">
+                <img
+                  class="faceIcon"
+                  src=" /Author/Icons/Icons-dribbble.svg "
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="Left_main_line1"></div>
+
+          <div class="Left_main_2">
+            <div class="PersonInfos">
+              <div class="AgeKey">Age:</div>
+              <div class="ResidenceKey">Residence:</div>
+              <div class="FreelanceKey">Freelance:</div>
+              <div class="AddressKey">Address:</div>
+            </div>
+
+            <div class="PersonAns">
+              <div class="AgeVal"><%=user.age%></div>
+              <div class="ResidanceVal"><%=user.residence%></div>
+              <div class="FreelanceVal"><%=user.freelance%></div>
+              <div class="AddressVal"><%=user.address%></div>
+            </div>
+          </div>
+
+          <div class="Left_main_line1"></div>
+
+          <div class="Left_main_3">
+            <h1 class="Langh1">Languages</h1>
+
+            <div class="UzbekDiv">
+              <p><%=user.languages[0]%></p>
+              <p>100%</p>
+            </div>
+
+            <div class="Left_main3yellow1"></div>
+
+            <div class="EnglishDiv">
+              <p><%=user.languages[1]%></p>
+              <p>80%</p>
+            </div>
+
+            <div class="Left_main3yellow2">
+              <div class="ChiziqProcent1"></div>
+            </div>
+
+            <div class="KoreanDiv">
+              <p><%=user.languages[2]%></p>
+              <p>60%</p>
+            </div>
+
+            <div class="Left_main3yellow3">
+              <div class="ChiziqProcent2"></div>
+            </div>
+          </div>
+
+          <div class="Left_main_line3"></div>
+
+          <div class="Left_main_4">
+            <h1 class="SkillsH1">Skills</h1>
+
+            <div class="HtmlDiv">
+              <p><%=user.skills[0]%></p>
+              <p>90%</p>
+            </div>
+
+            <div class="Left_main4SkillPer1">
+              <div class="ChiziqProcentSkl1"></div>
+            </div>
+
+            <div class="CssDiv">
+              <p><%=user.skills[1]%></p>
+              <p>80%</p>
+            </div>
+
+            <div class="Left_main4SkillPer2">
+              <div class="ChiziqProcentSkl2"></div>
+            </div>
+
+            <div class="JSDiv">
+              <p><%=user.skills[2]%></p>
+              <p>60%</p>
+            </div>
+
+            <div class="Left_main4SkillPer3">
+              <div class="ChiziqProcentSkl3"></div>
+            </div>
+
+            <div class="NodeJSDiv">
+              <p><%=user.skills[3]%></p>
+              <p>60%</p>
+            </div>
+
+            <div class="Left_main4SkillPer4">
+              <div class="ChiziqProcentSkl4"></div>
+            </div>
+          </div>
+
+          <div class="Left_main_line4"></div>
+
+          <div class="Left_main_5">
+            <h1 class="ExtraH1">Extra Skills</h1>
+
+            <div class="ExtraBgDiv">
+              <div class="MathDiv">
+                <div>
+                  <img
+                    class="PasteIcon"
+                    src=" /Author/Icons/Icons.svg"
+                    alt=""
+                  />
+                </div>
+
+                <div class="MathP"><%=user.extra_skills[0]%></div>
+              </div>
+
+              <div class="GitDiv">
+                <div>
+                  <img
+                    class="PasteIcon2"
+                    src=" /Author/Icons/Icons.svg"
+                    alt=""
+                  />
+                </div>
+                <div class="GithubP"><%=user.extra_skills[1]%></div>
+              </div>
+
+              <div class="PandaDiv">
+                <div>
+                  <img
+                    class="PasteIcon3"
+                    src=" /Author/Icons/Icons.svg"
+                    alt=""
+                  />
+                </div>
+                <div class="PandaP"><%=user.extra_skills[2]%></div>
+              </div>
+
+              <div class="VisionDiv">
+                <div>
+                  <img
+                    class="PasteIcon4"
+                    src=" /Author/Icons/Icons.svg"
+                    alt=""
+                  />
+                </div>
+                <div class="VisionP"><%=user.extra_skills[3]%></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="Left_main_line5"></div>
+
+          <div class="BtnCVDiv">
+            <button class="BtnCV">
+              DOWNLOAD CV
+              <img class="DownloadIcon" src="/Author/Icons/Frame.svg" alt="" />
+            </button>
+          </div>
+        </div>
+
+        <div class="Middle_main">
+          <div class="MainMenu">
+            <div class="MenuTextSide">
+              <div class="TextIntro">
+                I am <%=user.name%>
+                <span style="color: var(--Yellow, #ffb400); font-size: 48px">
+                  <%=user.profession%>
+                </span>
+              </div>
+              <div class="UzunIntroGap"><%=user.about_me%></div>
+              <div class="IntroBtnDiv">
+                <button class="IntroBtn">
+                  HIRE ME
+                  <img
+                    class="BtnIntroIcn"
+                    src="/Author/Icons/Frame.svg"
+                    alt=""
+                  />
+                </button>
+              </div>
+            </div>
+
+            <div class="MenuImgSide">
+              <img
+                class="TimurImg"
+                src="/Author/images/profile.png" "
+                alt=""
+              />
+            </div>
+
+            <div class="PolygonDiv">
+              <img
+                class="PolygonIcn"
+                src="/Author/Icons/Polygon 1.svg"
+                alt=""
+              />
+            </div>
+
+            <div class="Ellipse13Div">
+              <img
+                class="Ellipse13Icn"
+                src="/Author/Icons/Ellipse 13.svg"
+                alt=""
+              />
+            </div>
+
+            <div class="Rectangle52"></div>
+
+            <div class="Ellipse16Div">
+              <img
+                class="Ellipse16Icn"
+                src="/Author/Icons/Ellipse 16.svg"
+                alt=""
+              />
+            </div>
+
+            <div class="Ellipse15Div">
+              <img
+                class="Ellipse15Icn"
+                src="/Author/Icons/Ellipse 15.svg"
+                alt=""
+              />
+            </div>
+
+            <div class="Ellipse12Div">
+              <img
+                class="Ellipse12Icn"
+                src="/Author/Icons/Ellipse 12.svg"
+                alt=""
+              />
+            </div>
+
+            <div class="Rectangle51"></div>
+          </div>
+
+          <div class="MainMyServices">
+            <div class="TextSrvsDiv">
+              <div class="MySrs">My Services</div>
+              <div class="MySrsSntns"><%=user.my_services%></div>
+            </div>
+
+            <div class="ServiceGridsDiv">
+              <div class="Grid1">
+                <div class="WebIconDiv">
+                  <img src="/Author/Icons/coding.svg" alt="" />
+                </div>
+                <div class="WebSentence">Web Development</div>
+                <div class="WebSentence2"><%=user.Web_Development%></div>
+              </div>
+
+              <div class="Grid1">
+                <div class="WebIconDiv">
+                  <img src="/Author/Icons/illustration.svg" alt="" />
+                </div>
+                <div class="WebSentence">UI/UX Design</div>
+                <div class="WebSentence2"><%=user.UI_UX_Design%></div>
+              </div>
+
+              <div class="Grid1">
+                <div class="WebIconDiv">
+                  <img src="/Author/Icons/Microphone.svg" alt="" />
+                </div>
+                <div class="WebSentence">Sound Design</div>
+                <div class="WebSentence2"><%=user.Sound_Design%></div>
+              </div>
+
+              <div class="Grid1">
+                <div class="WebIconDiv">
+                  <img src="/Author/Icons/game-development.svg" alt="" />
+                </div>
+                <div class="WebSentence">Game Design</div>
+                <div class="WebSentence2"><%=user.Game_Design%></div>
+              </div>
+
+              <div class="Grid1">
+                <div class="WebIconDiv">
+                  <img src="/Author/Icons/Photographer.svg" alt="" />
+                </div>
+                <div class="WebSentence">Photography</div>
+                <div class="WebSentence2"><%=user.Photography%></div>
+              </div>
+
+              <div class="Grid1">
+                <div class="WebIconDiv"></div>
+                <div class="WebSentence">Advertising</div>
+                <div class="WebSentence2"><%=user.Advertising%></div>
+                <div style="color: #ffb400">ORDER NOW></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="Right_main">
+          <div class="MainOyDiv">
+            <img class="OyIcon" src="/Author/Icons/Contrast.svg" alt="" />
+          </div>
+
+          <div class="Main2Qolgan">
+            <div class="HomeDiv" style="background-color: #ffb400">
+              <img class="HomeIcon" src="/Author/Icons/Home.svg" alt="" />
+            </div>
+            <div class="HomeDiv">
+              <img class="HomeIcon" src="/Author/Icons/coding.svg" alt="" />
+            </div>
+            <div class="HomeDiv">
+              <img class="HomeIcon" src="/Author/Icons/cv.svg" alt="" />
+            </div>
+            <div class="HomeDiv">
+              <img class="HomeIcon" src="/Author/Icons/Portfolio.svg" alt="" />
+            </div>
+            <div class="HomeDiv">
+              <img class="HomeIcon" src="/Author/Icons/Blog.svg" alt="" />
+            </div>
+            <div class="HomeDiv">
+              <img class="HomeIcon" src="/Author/Icons/Contact.svg" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
