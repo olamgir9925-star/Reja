@@ -3,6 +3,7 @@
     "name": "MAX",
     "profession": "Software Engineer",
     "age": 27,
+    "my_services": "Web Development, AI Engineer, Mobile Development",
     "residence": "S.Korea",
     "adress": "S.Korea, Busan",
     "languages": ["Uzbek", "Korean", "English"],
