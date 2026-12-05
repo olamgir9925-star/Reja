@@ -1,6 +1,53 @@
 // Tasklr uchun train.js fayli
 
 //MITTASK
+// MITASK-B
+
+// Shunday function tuzing, u 1ta string parametrga ega bolsin, hamda osha stringda qatnashgan raqamlarni sonini bizga return qilsin.
+// MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
+
+
+function countDigits(string) {
+    let count = 0;
+
+    for (let i = 0; i < string.length; i++) {
+        switch (string[i]) {
+            case "0":
+            case "1":
+            case "2":
+            case "3":
+            case "4":
+            case "5":
+            case "6":
+            case "7":
+            case "8":
+            case "9":
+                count++;
+              
+        }
+    }
+
+    return count;
+}
+
+console.log(countDigits("ad2a54y79wet0sfgb9")); // 7
+
+// function countLetters(str) {
+//     let count = 0;
+
+//     for (let i = 0; i < str.length; i++) {
+//         if (
+//             (str[i] >= "a" && str[i] <= "z") ||
+//             (str[i] >= "A" && str[i] <= "Z")
+//         ) {
+//             count++;
+//         }
+//     }
+
+//     return count;
+// }
+
+// console.log(countLetters("ad2a54y79weot0sfgb9")); // 10
 
 // A_TASK
 // TASK A
@@ -13,20 +60,20 @@
 // 'engineer' so'zi tarkibida 'e' harfi 3 marotaba takrorlanganligi uchun
 // 3 sonini qaytaradi
 //define
-function countLetter(lettter, word) {
-    let count = 0;
-    for (let i = 0; i < word.length; i++) {
-        if (word[i] === lettter) {
-            count++;
-        }
-    }
-    return count === 0? "Bu harf so'zda yo'q" : count;
+// function countLetter(lettter, word) {
+//     let count = 0;
+//     for (let i = 0; i < word.length; i++) {
+//         if (word[i] === lettter) {
+//             count++;
+//         }
+//     }
+//     return count === 0? "Bu harf so'zda yo'q" : count;
     
-}
-// call
-console.log(countLetter("e", "engineer")); 
-console.log(countLetter("z", "engineer")); // Bu harf so'zda yo'q
-console.log(countLetter("n", "engineer")); 
+// }
+// // call
+// console.log(countLetter("e", "engineer")); 
+// console.log(countLetter("z", "engineer")); // Bu harf so'zda yo'q
+// console.log(countLetter("n", "engineer")); 
 
 
 // Asynchronous functionnpm 

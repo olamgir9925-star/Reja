@@ -36,13 +36,13 @@ app.get(`/author`, (req, res) => {
     res.render("author", { user: user });
 });
 app.get("/", function (req, res) {
-    res.render("harid");
+    res.render("reja");
 });  
 // xato git 
 
 const server = http.createServer(app); // server qurish 
 let PORT = 3000; // malum bir portga listen qilamiz 
 server.listen(PORT, function () {
-    console.log(`The server is running successfully on port ${PORT}`);
+    console.log(`The server is running successfully on port ${PORT}, http://localhost:${PORT}`);
 });
 
