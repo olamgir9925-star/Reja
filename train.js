@@ -6,31 +6,31 @@
 // Shunday function tuzing, u 1ta string parametrga ega bolsin, hamda osha stringda qatnashgan raqamlarni sonini bizga return qilsin.
 // MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
 
-
-function countDigits(string) {
+//Define
+function rafael(raqam) {
     let count = 0;
 
-    for (let i = 0; i < string.length; i++) {
-        switch (string[i]) {
-            case "0":
-            case "1":
-            case "2":
-            case "3":
-            case "4":
-            case "5":
-            case "6":
-            case "7":
-            case "8":
-            case "9":
-                count++;
-              
-        }
+    for (let i = 0; i < raqam.length; i++) {
+      if (raqam[i] >= 0 && raqam[i] <= 9) {
+        ++count 
+      }
     }
 
     return count;
 }
 
-console.log(countDigits("ad2a54y79wet0sfgb9")); // 7
+//Call 
+console.log(rafael("ad2a54y7944wetsfgb")); // 7
+
+
+
+
+
+
+
+
+
+
 
 // function countLetters(str) {
 //     let count = 0;
