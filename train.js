@@ -7,21 +7,20 @@
 // MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
 
 //Define
-function rafael(raqam) {
-    let count = 0;
+// function rafael(raqam) {
+//     let count = 0;
 
-    for (let i = 0; i < raqam.length; i++) {
-      if (raqam[i] >= 0 && raqam[i] <= 9) {
-        ++count 
-      }
-    }
+//     for (let i = 0; i < raqam.length; i++) {
+//       if (raqam[i] >= 0 && raqam[i] <= 9) {
+//         ++count 
+//       }
+//     }
 
-    return count;
-}
+//     return count;
+// }
 
-//Call 
-console.log(rafael("ad2a54y7944wetsfgb")); // 7
-
+// //Call 
+// console.log(rafael("ad2a54y7944wetsfgb")); // 7
 
 
 
