@@ -34,3 +34,26 @@ document
         console.log("Iltimos yana urining");
     });
 });
+
+document.addEventListener("click", function (e) {
+    // delete operations
+    if(e.target.classList.contains("delete-me")) {
+        if (confirm("Aniq uchirmoqchimisz")) {
+             axios
+             .post("/delete-item", {id: e.target.getAttribute("data-id")})
+             .then((respose) => {
+                console.log(respose.data);
+                e.target.parentElement.parentElement.remove();
+             })
+             .catch((err) => {
+               console.log("Iltimos yana urining") 
+             });
+        }
+            
+    }
+     
+     // edit operation
+     if(e.target.classList.contains("edit-me")) {
+      axios.post("/delete-item", )
+    }
+});
