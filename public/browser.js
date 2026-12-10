@@ -53,20 +53,24 @@ document.addEventListener("click", function (e) {
     }
      
   // edit operation
+  // yangi qiymat kiritish 57-dan 61gacha  
+  // 63dan 68gacha agar yangi qiymat bulsa 
+  // idet-item API ga kelib keyin databasedan malumotni uzgartiryabdi app.js 45dan 52gacha 
+  // keyin uni responseda qabul qilib olaiz 71dan 76gacha
      if (e.target.classList.contains("edit-me")) {
-      let userInput = prompt(
+      let userInput = prompt( 
         "Uzgartirish kiriting",
-         e.target.parentElement.parentElement.querySelector(".item-text").innerHTML
+         e.target.parentElement.parentElement.querySelector(".item-text").innerHTML  // bu etarget uzgartishni bosganimizda bizda boshlangich qiymatni kursatib beradi paren elementdan item-textni olib beradi
     );
       if(userInput){  // agar yangi qiymat bulsa 
-        axios
+        axios //Backend API ga post qilish 
         .post("/edit-item", { //step1 axios orqali post qilyabmiz va
             id: e.target.getAttribute("data-id"),
             new_input: userInput,
         })
         .then(response => { // step5 va bu yerda qabul qilb olyabmz
            console.log(response.data);
-           e.target.parentElement.parentElement.querySelector(
+           e.target.parentElement.parentElement.querySelector( // uzgargan qiymatni bizga kursatish 
             " .item-text")
            .innerHTML = userInput; //uzgargan qiymatimiz shu yerda chiqadi
         })
@@ -84,3 +88,5 @@ document.getElementById("clean-all").addEventListener("click", function() {
 
     });
 });
+
+// ptompt- popap uzgarish knopkasi bosilganda uni kiritadigan maxsus browser komanda

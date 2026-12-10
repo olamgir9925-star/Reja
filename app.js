@@ -45,17 +45,17 @@ db.collection("plans").deleteOne({_id: new mongodb.ObjectId(id)},
 app.post("/edit-item", (req, res) => {
     const data = req.body;
     console.log(data);
-    db.collection("plans").findOneAndUpdate( //step3databasedan malumot uzgaryabdi
+    db.collection("plans").findOneAndUpdate( //step3databasedan malumot uzgaryabdi finoneupdate databaseni uzagrtirish komandasi
         {_id: new mongodb.ObjectId(data.id)}, 
-        {$set: {reja: data.new_input}}, 
+        {$set: {reja: data.new_input}}, // reja yangi text bilan nomlanishi
         function(err, data) {
-            res.json({ state: "success" }); // step4 res.json orqali success yuboryabmiz 
+            res.json({ state: "success" }); // step4 muvafffaqqiyatli amalga oshsa rejson orqali success qaytadi 
         }
     );
     // res.end("done");
 });
 
-// Traditional API 
+
 app.post("/delete-all", (req, res) =>{
     if(req.body.delete_all) {
         db.collection("plans").deleteMany(function() {
