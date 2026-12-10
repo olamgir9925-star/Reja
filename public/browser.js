@@ -52,8 +52,35 @@ document.addEventListener("click", function (e) {
             
     }
      
-     // edit operation
-     if(e.target.classList.contains("edit-me")) {
-      axios.post("/delete-item", )
+  // edit operation
+     if (e.target.classList.contains("edit-me")) {
+      let userInput = prompt(
+        "Uzgartirish kiriting",
+         e.target.parentElement.parentElement.querySelector(".item-text").innerHTML
+    );
+      if(userInput){  // agar yangi qiymat bulsa 
+        axios
+        .post("/edit-item", { //step1 axios orqali post qilyabmiz va
+            id: e.target.getAttribute("data-id"),
+            new_input: userInput,
+        })
+        .then(response => { // step5 va bu yerda qabul qilb olyabmz
+           console.log(response.data);
+           e.target.parentElement.parentElement.querySelector(
+            " .item-text")
+           .innerHTML = userInput; //uzgargan qiymatimiz shu yerda chiqadi
+        })
+        .catch(err => {
+         console.log("Iltimos qaytaddan harakat qiling");
+        })
+      }
     }
+});
+
+document.getElementById("clean-all").addEventListener("click", function() {
+    axios.post("/delete-all", { delete_all: true}).then(respose => {
+        alert(respose.data.state);
+        document.location.reload();
+
+    });
 });

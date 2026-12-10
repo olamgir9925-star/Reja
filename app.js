@@ -41,22 +41,50 @@ db.collection("plans").deleteOne({_id: new mongodb.ObjectId(id)},
  res.json({state: "success"});  
 })
 });
+// step2axios orqali qilngan post edit-itemga kelyabdi 
+app.post("/edit-item", (req, res) => {
+    const data = req.body;
+    console.log(data);
+    db.collection("plans").findOneAndUpdate( //step3databasedan malumot uzgaryabdi
+        {_id: new mongodb.ObjectId(data.id)}, 
+        {$set: {reja: data.new_input}}, 
+        function(err, data) {
+            res.json({ state: "success" }); // step4 res.json orqali success yuboryabmiz 
+        }
+    );
+    // res.end("done");
+});
 
-
+// Traditional API 
+app.post("/delete-all", (req, res) =>{
+    if(req.body.delete_all) {
+        db.collection("plans").deleteMany(function() {
+            res.json({state: "hamma rejalar delete bulsinmi"});
+        })
+    }
+})
 app.get("/", function (req, res) {
+    // STEP 2 frontenddan backkendga kirish
     console.log(`user intered /`)
-    db.collection("plans").find().toArray((err, data) => {
+
+    // STEP-3 Backkenddan databasega junatish
+    db.collection("plans")
+    .find()
+    .toArray((err, data) => {
+
+        // STEP - 4 Databasedan dan backkendga qaytish
         if(err) {
             console.log(err);
             res.end("something went wrong");
         } else {
             console.log(data);
             res.render("reja", { items: data});
+            // STEP-5 Backendda HTML qurib Frontendga junatadi 
         }
     });
   
 });  
-// xato git 
+// xato git
 
 module.exports = app;
 
